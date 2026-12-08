@@ -21,4 +21,30 @@ all that needed is to then copy the ip adress on the ip grab and use another sys
 username@192.168.0.67 then the password 
  }
 
+
+scripting
+{
+# simple script that can welcome you and show your disks and memory in one execution 
+
+file name- /myinfo.sh
+create a text file then edit with sudo nano then the file name          # name the file so it can be organised and readable 
+echo "Hello, brazil"
+echo "frosty"
+echo "192.168.0.67"
+echo "--- Disk ---"
+df -h /
+echo "--- Memory ---"
+free -h
+
+# exit
+# add chmod command so you can be able to execute it 
+nano chmod 
+adding the chmod command as all it is right now is a file that can be executed 
+
+
+
+
+
+}
+
  
