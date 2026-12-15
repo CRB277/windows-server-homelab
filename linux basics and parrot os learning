@@ -1,0 +1,13 @@
+# parrot os and linux learning 
+ls -a # creates a long list of all the directories and the folders 
+mkdir # creates a folder or a test file .txt if its a text file 
+rm - r # removes a folder or text file 
+| grep # bascially a glorified serch bar just put what you want to search after grep 
+ip # shows your ip adress that the computer is currently on 
+nano # is a text editor that can be turn into a execution file with the chmod command 
+chmod +x # makes the file to be executable 
+ping # asends packets to the location you want for example 192.168.1.1 
+netdiscover # sees all the devices on the network if connected 
+man # find a manual for whatever command eg. man ls 
+sudo apt update && sudo apt upgrade # looks for updates and upgrades and applies them 
+cat # sees the file txt that you select 
