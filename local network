@@ -1,0 +1,21 @@
+Local 
+Mac addresses every computer and device has them so it can send and receive data 
+- unicast (sends data to a specific device)
+- Multicast (sends data to multiple devices) 
+- Broadcast (sends data to everyone) all F’s 
+How a switch works 
+If it receives a frame it would then look at the reviews data and put in MAC address table then look at where it’s going to and sends it to the port. But if no address to send to it sends to all of the devices and then the one that responds back it would write into the MAC address table. 
+
+- can isolate a switch to help with security which is VLAN
+- Can also have an access point which is have but isn’t the WiFi box as I have that connected into a switch and WiFi is connect into the switch 
+
+Trunk 
+Is a port that is able to carry multiple VLAN it does this by adding a small VLAN id tag on each frame 
+￼
+If pc1 wants to send a message to pc2 it will send a unknown unicast when switch 2 and 3 get it it sends an unknown unicast aswell because they don’t know the destination either now’s there is a broadcast storm 
+
+STP (spamming tree protocol)
+Block a redundant interface  so that this loop never happens in the first place 
+
+LACP 
+one Ethernet cable isn’t enough for a heavy load like 50 computers so multiple Ethernet cables act as 1 Ethernet cable 
