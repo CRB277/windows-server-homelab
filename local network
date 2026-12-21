@@ -1,21 +1,33 @@
 Local 
-Mac addresses every computer and device has them so it can send and receive data 
+every network connection has a MAC address so you can send and recieve data on a local network. a laptop and ethenet has two
+MAC addresses deliver daata within your local network. Compared to IP addresses which get it between networks.
 - unicast (sends data to a specific device)
-- Multicast (sends data to multiple devices) 
-- Broadcast (sends data to everyone) all F’s 
+- Multicast (sends data to multiple devicesthat have joined the group) 
+- Broadcast (sends data to everyone) all F’s (FF:FF:FF:FF:FF:FF)
 How a switch works 
 If it receives a frame it would then look at the reviews data and put in MAC address table then look at where it’s going to and sends it to the port. But if no address to send to it sends to all of the devices and then the one that responds back it would write into the MAC address table. 
 
-- can isolate a switch to help with security which is VLAN
-- Can also have an access point which is have but isn’t the WiFi box as I have that connected into a switch and WiFi is connect into the switch 
+How a switch works
+A frame arrives on a port. the switch then reads the source MAC address and saves the address table with the port number. 
+Then looks at the MAC destintion address which if known sends the fram only to that port. however if unknown it sends out of every port expect the one it came in on. which is called flooding.
+When the right device replies the switch learns where it is and adds it to the table.
+
+VLAN
+can isolate a switch to help with security which is VLAN
+Devices that are in different VLAN's cant talk to each other without a router
+
+Access point
+Can also have an access point which is have but isn’t the WiFi box as I have that connected into a switch and WiFi is connect into the switch 
+Home usually has one in allready 
 
 Trunk 
 Is a port that is able to carry multiple VLAN it does this by adding a small VLAN id tag on each frame 
-￼
-If pc1 wants to send a message to pc2 it will send a unknown unicast when switch 2 and 3 get it it sends an unknown unicast aswell because they don’t know the destination either now’s there is a broadcast storm 
+
+Broadcast storms￼
+If pc1 wants to send a message to pc2 it will send a unknown unicast when switch 2 and 3 get it it sends an unknown unicast aswell because they don’t know the destination either now’s there is a broadcast storm as there is a constant loop as it keeps copying and sending to the different switches 
 
 STP (spamming tree protocol)
 Block a redundant interface  so that this loop never happens in the first place 
 
 LACP 
-one Ethernet cable isn’t enough for a heavy load like 50 computers so multiple Ethernet cables act as 1 Ethernet cable 
+One Ethernet cable isn’t enough for a heavy load like 50 computers so multiple Ethernet cables can act as 1 Ethernet cable so the data isnt bottlenecked
