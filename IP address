@@ -1,7 +1,40 @@
 Ip address lesson 1 
-- Every device has a up address 
-- Router gives the ip address to the devices when connected something to do with dhcp 
-- Ip address can go up to 255 example 192.168.1.25
+Every device that talk on a network has a ip address. 
+A ip address has fournumbers and each one goes from 0 to 255 eg. 192.168.1.25
+
+How a device gets one 
+Router gives the ip address to the devices when connected something to do with dhcp (Dynamic Host Configuration Protocol) 
+
+Where the number comes from
+Home networks use private address ranges that are aside form this. main one is 192.168.x.x
+The router maker sets which range it uses by defualt, often 192.168.1.x or 192.168.0.x which you can chnage in the router settings if you want.
+
+subnet mask 
+Usual home subnet mask is 255.255.255.0 
+255 stands for the netowrk part and the 0 stands for host part which you can chnage 
+255 is a fixed thing and cannot chnage while 0 means you can chnage it but you have to compare it to the io address 
+for example 
+ip address 192.168.1.50
+subnetmask 255.255.255.0
+I can only change my host name as the first 3 numbers are fixed so i can only chnage the last one. 
+
+Special addresses 
+network addresses - 192.168.1.0
+broadcast address - 192.168.1.255 (sends data to every device on the network)
+defualt gateway - 192.168.1.1 normally the roters address device sends traffic for the other networks like the internet 
+
+How many devices 
+the host number goes up to 255 which gives you 256 addressses take away the network address (.0) and the broadcast address (.225) and 254 are left for more devices 
+
+Ping 
+ping checks wheather the device is awake over the network eg. ping 192.168.1.1 which keeps sending data packets out and seeing if you get a reply back normally unitl you stop the command with ctrl C and then you get a rundown of how long each packet takes 
+Some devices to block ping though so no reply at all doesnt always mean the device is off. 
+
+Cables 
+2 different types of cables that send data 
+- Ethernet cabels sends data as an electrical signal which sends 1 and 2 in pulses however the singal fades over long distances so cable is limited to 100 meters. Made of copper as its the best electrical conductor.  
+- Fibre optics sends data as pulses of light which can go much further and isnt effected by electrical interference. Made of glass and alot of insulation for protection. 
+
 - Opra decides the numbers normally start with 192.168.1
 - If the subnet/net mask is 255 means it can never change but the 0 means that you can change it 
 - 192.168.1 (first 3 numbers) are the network portion 
