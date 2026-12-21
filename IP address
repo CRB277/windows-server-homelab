@@ -1,0 +1,16 @@
+Ip address lesson 1 
+- Every device has a up address 
+- Router gives the ip address to the devices when connected something to do with dhcp 
+- Ip address can go up to 255 example 192.168.1.25
+- Opra decides the numbers normally start with 192.168.1
+- If the subnet/net mask is 255 means it can never change but the 0 means that you can change it 
+- 192.168.1 (first 3 numbers) are the network portion 
+- Last one is the host number 
+- Broadcast cast/default gateway is the router that you are currently connect to 
+- you technically have 255 systems to add to your WiFi router except from 2 they are 192.168.1.0 and 192.168.1.255
+- 192.168.1.0 is the network address 
+- 192.168.1.255 is the broadcast address 
+- Overall you have 253 ip addresses to give out to devices 
+- Ping to see if the device is awake 
+- -Ethernet cables last for 100 meters which uses electricity to send data (1 and 0) as electricity fades out at long distances
+- Fiber optic cables use pulses of light to send data 
