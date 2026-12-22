@@ -1,0 +1,27 @@
+What is DNS 
+Often called the phonebook of the internet
+is the domain name system it stores domains on servers so when you serch a webiste on your laptop or network DNS is introduced so you get the right ip address for that domain. DNS is only intorduced if the ip address of the domain isnt in your cache. 
+A common DNS server is google (8.8.8.8)
+How the process works 
+browser checks your browsing history to see if you have the sites ip address. if not your computer checks its own cache and the hosts files. if they have either DNS isnst introduced. 
+if not result your computer asks a DNS resolver whats the ip address for the webiste the resolver is normally your router or internet provider or one that you have chosen like 8.8.8.8 if the resolver has the answer it replies stright away. 
+The resolver then asks one server at a time first the root server which they ask the .uk TLD server which replies with ask the webistes authoritative name server which gives the IP address which reads it from it zone file. 
+When ip address is found both the resolver and the computer save it for a while called TTL so the next lookup is instant. 
+Browser now connects to that ip address and loads the webiste. 
+
+In order 
+1.Brazil ( Me )      
+
+2.Check Cache (If not found ask resolver)
+
+3.DNS Resolver eg google 8.8.8.8  ----> 4. Root servers (Ask the .com server) ----> 5. .com server TLD (Ask brazil.com's server) ----> 6. Brazil.com's server (ip address is 203.0.113.10)
+
+7. Ip of brazil.com 203.0.113.10 is sent back to you so brower can open and save it on both computer and browser cache
+
+DNS normall lookups travel across the network as plain text and DNS over https (DoH) hides them by wrapping them in the same encryption that protects websites. 
+
+DNS over HTTPS 
+Browser or computer opens an encrypted HHTPS connection to a DoH resolver such as cloudflare or google 
+Sends a question of "what is the ip address"
+The resolver looks up as normal: Root, TLD, then authoritative server 
+Answer comes back through the same encrypted connection which uses port 443 the same as secure webistes.
