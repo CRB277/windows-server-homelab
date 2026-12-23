@@ -1,0 +1,8 @@
+SSH, HTTP and HTTPS 
+SSH stands for secure powershell which is used for remote login and other secure network services between two computers. 
+Main purpose of it is to provide a sceure and encrypted connection betweeen the client and server ensuring data sent and received bwteen them is protected. 
+
+Process of using SSH 
+1. client initialtion - A user on a client machine wants to connect tp a remote server. the client initiates a connection to the serves SSH port (defualt is 22)
+
+2. Key exchange - once connection works the client and server perfrom a key exchange to create a shared secret key. which the key is used for encrypting the data. 
