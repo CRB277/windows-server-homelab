@@ -5,4 +5,12 @@ Main purpose of it is to provide a sceure and encrypted connection betweeen the 
 Process of using SSH 
 1. client initialtion - A user on a client machine wants to connect tp a remote server. the client initiates a connection to the serves SSH port (defualt is 22)
 
-2. Key exchange - once connection works the client and server perfrom a key exchange to create a shared secret key. which the key is used for encrypting the data. 
+2. Key exchange - Once connection works the client and server perfrom a key exchange to create a shared secret key. which the key is used for encrypting the data. The key exchnage involves mutiple cryptographic alogorithms, including Diffie-Helman, RSA and ECDSA.
+
+3. Authentication - The server sends a list od authentication methodsit supports. The client selects an authentication method and sends the necessary credentials eg username and password. The server verifies the credentials if correct the user is authenticated. 
+
+4. Session established - When successful the server and client establish a secure connection. The client than can execute commands on the remote server. 
+
+5. Data Transfer - Any commands or files transferred between the client and the server are encrypyed using the shared secret key. This ensures no tampering or intercepted. 
+
+6. Session Terminated - When the user is done, the client can send the appropriate command to stop the SSH. The session endd and the client can server close the connection between them. 
