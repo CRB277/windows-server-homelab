@@ -14,3 +14,6 @@ Process of using SSH
 5. Data Transfer - Any commands or files transferred between the client and the server are encrypyed using the shared secret key. This ensures no tampering or intercepted. 
 
 6. Session Terminated - When the user is done, the client can send the appropriate command to stop the SSH. The session endd and the client can server close the connection between them. 
+
+Example of SSH session 
+open terminal --> connect to server (SSH brazil@192.168.0.1.) --> enter credentials --> execute commands for your server (192.168.0.1 --> exit session when done
