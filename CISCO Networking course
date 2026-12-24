@@ -27,3 +27,20 @@ client is the computer host that have software installed that enables the host t
 servers are the hosts that have software installed which enables them to provide info eg web pages and emails etc. 
 
 peer 2 peer network 
+simplist p2p network consists of 2 direct connected computers wired or wireless. mutiple pc's can be connected to a larger p2p but requires a network device such as a switch to interconnect the computers. 
+
+Networking components 
+- End devices = laptops, phone, printers etc. 
+- Intermediary devices = routers, LAN switches, Firewall 
+- Networking media = Wireless, LAN, WAN 
+
+ISP (internet service provider)
+provides a link between home network and the internet. 
+examples: web hosting, FTP hosting, POP internet access 
+Connections
+babkbone of the internet which consists of fiber optic cables with expenisve networking switches and routers that direct the flow of data. 
+
+Cables and DSL connections 
+most home network users dont connect their ISP with fiber cables the most common is:
+- cable offered by tele service providers which the signal is carried on the same coaxial cable. 
+- DSL (digital subsriber line) requires speicial high speed modem that seperates the DSL signal from telephone signal and provides an ethernet connection to a host. 
