@@ -5,3 +5,25 @@ Cisco Networking course
 -Inferred Data (data collected from other things an example would be credit score) 
 -Observed Data (directly watching and recording what naturally happens example would be retail stores using heat mapping software on camera to see what asile is the best selling wise)
 
+computers a network works in bits (binary code)
+example. hey = 01101000 01100101 01111001 (ASCII bit translator)
+common methods of data transmissions 
+-Electrical 
+-Optical (pulses of light)
+-Wireless (radio waves)
+
+bandwidth 
+bits p/s     - bps         1bps =fundermental unit of bandwidth 
+kilobits p/s - kbps        1kbps=1000 bps =10 (power 3)bps
+megabits p/s - mbps        1mbps=1,000,000 bits =10 (power 6)bps
+gigabits p/s - gbps        1gbps=1,000,000,000 bits =10 (power 9)bps
+terabits p/s - tbps        1tbps=1,000,000,000,000 bits =10 (power 12)bps
+
+peer 2 peer 
+Is two connected computers which are able to connect to each other and exchange data and services with each other eg text messages as they act as a client and server 
+
+clients/server 
+client is the computer host that have software installed that enables the host to request and display the info obtained from the server client software example is google, chrome etc. 
+servers are the hosts that have software installed which enables them to provide info eg web pages and emails etc. 
+
+peer 2 peer network 
